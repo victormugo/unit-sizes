@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">tallasMundiales</string>
+    <string name="action_settings">Settings</string>
+    <string name="hello_world">Hello world!</string>
+	<string name="tituloCargando">Conversor de tallas de ropa mundial</string>
+    <string name="contenidoAbout">Conversor de tallas de ropa mundial</string>
+    <string name="contenidoAbout2">Conversor de tallas de ropa es una aplicación donde podrás saber la equivalencia de tu talla de ropa en otros paises.\n\n\nContacto: www.victormugo.com</string>
+    <string name="acerca">Acerca De...</string>
+	<string name="victormugo">victormugo.com</string>
+</resources>

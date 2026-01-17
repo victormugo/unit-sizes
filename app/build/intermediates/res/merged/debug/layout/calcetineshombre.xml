@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout 
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/textura9"
+    android:orientation="vertical"
+    tools:context=".calcetinesHombre" >
+
+    <com.google.android.gms.ads.AdView 
+        xmlns:ads="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/adView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        ads:adUnitId="ca-app-pub-5354050361031553/2257577821"
+        ads:adSize="BANNER"/>
+    
+    <LinearLayout
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_alignParentLeft="true"
+        android:background="@android:drawable/bottom_bar"
+        android:orientation="horizontal"
+        android:paddingBottom="5.0dip"
+        android:paddingLeft="4.0dip"
+        android:paddingRight="4.0dip"
+        android:paddingTop="1.0dip" >
+        
+        <ImageView
+            android:id="@+id/logo1"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:layout_alignParentLeft="true"
+            android:layout_alignParentRight="true"
+            android:layout_weight="0.02"
+            android:src="@drawable/europe" />
+		
+		<ImageView
+		    android:id="@+id/logo2"
+		    android:layout_width="wrap_content"
+		    android:layout_height="match_parent"
+		    android:layout_alignParentLeft="true"
+		    android:layout_alignParentRight="true"
+		    android:layout_weight="0.02"
+		    android:src="@drawable/usa" />
+		
+		<ImageView
+		    android:id="@+id/logo3"
+		    android:layout_width="wrap_content"
+		    android:layout_height="match_parent"
+		    android:layout_alignParentLeft="true"
+		    android:layout_alignParentRight="true"
+		    android:layout_weight="0.02"
+		    android:src="@drawable/uk" />
+
+    </LinearLayout>
+        
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="fill_parent" >
+	    
+	    <TableLayout
+	        android:layout_width="fill_parent"
+	        android:layout_height="fill_parent"
+	        android:stretchColumns="3">
+	        
+	        <!-- Fila 1 -->
+	        <LinearLayout>
+	        	<TextView
+		            android:id="@+id/edit_energia"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="39"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia1"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="9.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia2"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="9.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+        	</LinearLayout>
+        
+        	<!-- Fila 2 -->	
+        	<LinearLayout>
+	        	<TextView
+		            android:id="@+id/edit_energia3"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="40"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia4"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="10"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia5"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="10"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+        	</LinearLayout>
+	        	
+        	<!-- Fila 3 -->	
+        	<LinearLayout>
+	        	<TextView
+		            android:id="@+id/edit_energia6"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="41"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia7"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="10.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia8"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="10.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+        	</LinearLayout>
+        	
+        	<!-- Fila 4 -->	
+        	<LinearLayout>
+	        	<TextView
+		            android:id="@+id/edit_energia9"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="42"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia10"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="11"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia11"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="11"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+        	</LinearLayout>
+        	
+        	<!-- Fila 5 -->	
+        	<LinearLayout>
+	        	<TextView
+		            android:id="@+id/edit_energia12"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="43"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia13"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="11.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia14"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="11.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+        	</LinearLayout>
+        	
+        	<!-- Fila 6 -->	
+        	<LinearLayout>
+	        	<TextView
+		            android:id="@+id/edit_energia15"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="44"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia16"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="12"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia17"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="12"
+		            android:gravity="center"
+		            android:background="#dcdcdc"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+        	</LinearLayout>
+        	
+        	<!-- Fila 7 -->	
+        	<LinearLayout>
+	        	<TextView
+		            android:id="@+id/edit_energia18"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="45"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia19"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="12.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+	        	<TextView
+		            android:id="@+id/edit_energia20"
+		            android:layout_width="fill_parent"
+		            android:layout_height="match_parent"
+		            android:layout_weight="1"
+		            android:text="12.5"
+		            android:gravity="center"
+		            android:background="#c0c0c0"
+		            android:textAppearance="?android:attr/textAppearanceLarge" />
+        	</LinearLayout>
+	    </TableLayout>
+	    
+	</ScrollView>
+
+</LinearLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/tallasMundiales/app/src/main/res/layout/calcetineshombre.xml -->

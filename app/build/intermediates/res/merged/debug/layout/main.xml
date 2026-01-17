@@ -1,0 +1,421 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background"
+    android:orientation="vertical"
+    tools:context=".MainActivity" >
+    
+	<com.google.android.gms.ads.AdView 
+        xmlns:ads="http://schemas.android.com/apk/res-auto"
+        android:id="@+id/adView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        ads:adUnitId="ca-app-pub-5354050361031553/2257577821"
+        ads:adSize="BANNER"/>
+ 
+	<TableLayout
+	        android:layout_width="fill_parent"
+	        android:layout_height="72dp"
+	        android:background="#b0b0b0"
+	        android:stretchColumns="2" >
+	        
+	    	<LinearLayout
+	    	    android:id="@+id/LinearLayoutTablaInfo"
+		        android:layout_width="fill_parent"
+		        android:layout_height="70dp"
+		        android:background="#428bca"
+		        android:orientation="horizontal">
+
+	            <ImageView
+	                android:id="@+id/Men"
+	                android:layout_width="fill_parent"
+	                android:layout_height="60dp"
+	                android:layout_margin="5dp"
+	                android:layout_weight="1.00"
+	                android:background="#DADFDF"
+	                android:src="@drawable/men" />
+	
+	            <ImageView
+	                android:id="@+id/Women"
+	                android:layout_width="fill_parent"
+	                android:layout_height="60dp"
+	                android:layout_margin="5dp"
+	                android:layout_weight="1.00"
+	                android:background="#DFDADF"
+	                android:src="@drawable/women" />
+
+	        </LinearLayout>
+	</TableLayout>
+	
+    <ScrollView
+        android:layout_width="fill_parent"
+        android:layout_height="wrap_content" >
+   
+	    <TableLayout
+	        android:layout_width="fill_parent"
+	        android:layout_height="341dp"
+	        android:stretchColumns="2" >
+	
+	        <LinearLayout>
+	            <Button
+	                android:id="@+id/btnShoesMen"
+	                android:layout_width="fill_parent"
+	                android:layout_height="match_parent"
+	                android:layout_margin="10dp"
+	                android:layout_weight="1"
+	                android:onClick="zapatosHombre"
+	                android:text="shoes"
+	                android:textStyle="bold"
+	                android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/shoemen"/>
+	
+	            <Button
+	                android:id="@+id/btnShoesWomen"
+	                android:layout_width="fill_parent"
+	                android:layout_height="match_parent"
+	                android:layout_margin="10dp"
+	                android:layout_weight="1"
+	                android:onClick="zapatosMujer"
+	                android:text="shoes"
+	                android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:textStyle="bold"
+	                android:drawableTop="@drawable/shoewomen"/>
+			</LinearLayout>
+			
+	        <View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true"/>
+	        
+	        <LinearLayout>
+				<Button
+				    android:id="@+id/btnSuitsMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:text="suit"
+				    android:textStyle="bold"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/suit"
+				    android:onClick="trajesHombre" />
+			
+				<Button
+				    android:id="@+id/btnSuitWomen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:text="suit"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/suitwomen"
+				    android:onClick="trajesMujer" />
+			</LinearLayout>
+			
+	        <View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true"/>
+	        
+	        <LinearLayout>
+				<Button
+				    android:id="@+id/btnShirtsMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:onClick="camisasHombre"
+			        android:text="shirt"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/shirtmen" />
+			
+				<Button
+				    android:id="@+id/btnClothing"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:onClick="ropaMujer"
+			        android:text="clothes"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/clotheswomen"/>
+			</LinearLayout>
+				
+	        <View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true"/>
+	        
+			<LinearLayout>
+				<Button
+				    android:id="@+id/btnTShirtsMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:onClick="camisetasHombre"
+			        android:text="t-shirt"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/tshirtmen"/>
+			
+				<Button
+				    android:id="@+id/btnBlouses"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:onClick="blusasMujer"
+			        android:text="blouse"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/blouse"/>
+			</LinearLayout>
+				
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true" />
+			
+			<LinearLayout>
+				<Button
+				    android:id="@+id/btnSweatersMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:onClick="suetersHombre"
+			        android:text="sweater"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/sweatermen"/>
+			
+				<Button
+				    android:id="@+id/btnSweatersWomen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:onClick="suetersMujer"
+			        android:text="sweater"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/sweaterwomen"/>
+			</LinearLayout>
+				
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true" />
+			
+			<LinearLayout>
+			    <Button
+				    android:id="@+id/btnJersey"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:text="jersey"
+				    android:textStyle="bold"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/jersey"
+				    android:onClick="jerseyHombre" />
+			    
+			    <Button
+				    android:id="@+id/btnDresses"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:onClick="vestidosMujer"
+			        android:text="dress"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/dress"/>
+			</LinearLayout>
+			
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true" />
+			
+			<LinearLayout>    
+				<Button
+				    android:id="@+id/btnJaquetMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:text="jacket"
+				    android:textStyle="bold"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/jacketmen"
+				    android:onClick="chaquetasHombre" />
+			
+				<Button
+				    android:id="@+id/btnJaquetWomen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:text="jacket"
+				    android:textStyle="bold"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/jacketwomen"
+				    android:onClick="chaquetasMujer" />
+			</LinearLayout>
+			
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true" />
+			
+			<LinearLayout>
+			    <Button
+				    android:id="@+id/btnTrousersMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:text="trousers"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/trousers"
+				    android:onClick="pantalonesHombre" />
+			    
+				<Button
+				    android:id="@+id/btnBodices"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:text="bodices"
+				    android:textStyle="bold"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/bodices"
+				    android:onClick="corpinosMujer" />
+			</LinearLayout>
+			
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true" />
+			
+			<LinearLayout>    
+				<Button
+				    android:id="@+id/btnunderwearMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:text="underpants"
+				    android:textStyle="bold"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/underpants"
+				    android:onClick="ropaInteriorHombre" />
+			
+				<Button
+				    android:id="@+id/btnunderwearWomen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:text="panties"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/panties"
+				    android:onClick="ropaInteriorMujer" />
+			</LinearLayout>
+			
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true"/>
+			
+			<LinearLayout>
+				<Button
+				    android:id="@+id/btnSocksMen"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+				    android:text="socks"
+				    android:textStyle="bold"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/socks"
+				    android:onClick="calcetinesHombre" />
+			
+				<Button
+				    android:id="@+id/btnTights"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:text="tights"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/tights"
+				    android:onClick="mediasMujer" />
+			</LinearLayout>
+			
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true"/>
+			
+			<LinearLayout>
+			     <Button
+				    android:id="@+id/btnRings"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:text="rings"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/ring"
+				    android:onClick="anillos" />
+			
+				<Button
+				    android:id="@+id/btnBra"
+				    android:layout_width="fill_parent"
+			        android:layout_height="match_parent"
+			        android:layout_margin="10dp"
+			        android:layout_weight="1"
+			        android:text="bra"
+			        android:textStyle="bold"
+			        android:background="#ACB9C7"
+	                android:textColor="#fff"
+	                android:drawableTop="@drawable/bra"
+				    android:onClick="sujetadorMujer" />
+			</LinearLayout>
+			
+			<View android:background="#fff" android:layout_width = "fill_parent" android:layout_height="1dip" android:layout_centerVertical ="true"/>
+			
+			<LinearLayout>
+			    <Button
+				    android:id="@+id/btnHat"
+				    android:layout_width="fill_parent"
+				    android:layout_height="match_parent"
+				    android:layout_margin="10dp"
+				    android:layout_weight="1"
+				    android:drawableTop="@drawable/hatmen"
+				    android:onClick="sombrerosHombre"
+				    android:text="hat"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+				    android:textStyle="bold" />
+			
+				<Button
+				    android:id="@+id/btnHatWomen"
+				    android:layout_width="fill_parent"
+				    android:layout_height="match_parent"
+				    android:layout_margin="10dp"
+				    android:layout_weight="1"
+				    android:drawableTop="@drawable/hatwomen"
+				    android:onClick="sombrerosMujer"
+				    android:text="hat"
+				    android:background="#ACB9C7"
+	                android:textColor="#fff"
+				    android:textStyle="bold" />
+	        </LinearLayout>
+	        
+	    </TableLayout>
+	</ScrollView>
+</LinearLayout><!-- From: file:/C:/Users/victo_000/StudioProjects/tallasMundiales/app/src/main/res/layout/main.xml -->

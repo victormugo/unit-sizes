@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+  	android:layout_height="wrap_content"
+    android:background="#ffffff"
+    android:keepScreenOn="true"
+    android:orientation="vertical" >
+
+    <ImageView
+        android:id="@+id/iconoApp"
+        android:layout_width="120dp"
+        android:layout_height="110dp"
+        android:layout_alignParentRight="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginTop="15dp"
+        android:padding="10dp"
+        android:src="@drawable/ic_launcher" />
+
+    <TextView
+        android:id="@+id/infoAcercaDe"
+        android:layout_width="257dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignTop="@+id/iconoApp"
+        android:layout_toLeftOf="@+id/iconoApp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:text="@string/contenidoAbout"
+        android:textColor="#000"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/info2AcercaDe"
+        android:layout_width="257dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentRight="true"
+        android:layout_below="@+id/iconoApp"
+        android:paddingBottom="15dp"
+        android:paddingLeft="10dp"
+        android:paddingRight="10dp"
+        android:text="@string/contenidoAbout2"
+        android:textColor="#000"
+        android:textSize="17sp" />
+
+    <ImageView
+        android:id="@+id/iconoAcercaDeVictor"
+        android:layout_width="120dp"
+        android:layout_height="110dp"
+        android:layout_below="@+id/info2AcercaDe"
+        android:layout_toLeftOf="@+id/iconoApp"
+        android:padding="10dp"
+        android:src="@drawable/victormugo" />
+
+</RelativeLayout>
